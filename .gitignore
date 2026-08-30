@@ -1,0 +1,21 @@
+# ===== Frontend (Node / Vite) =====
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/*.local
+
+# ===== Backend (Java / Maven) =====
+backend/target/
+*.class
+
+# ===== IDE / OS junk =====
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# ===== Secrets =====
+*.env
+!*.env.example
